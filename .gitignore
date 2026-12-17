@@ -157,3 +157,4 @@ browser-profile/
 # Keep the dummy sample inputs and the env template
 !.env.toml.sample
 !sample_data/*.csv
+!sample_data/LookupTable.xlsx

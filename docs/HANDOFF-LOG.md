@@ -51,6 +51,10 @@ Next steps:
   `.env.toml.sample` are kept. Still ignored: `.env.toml`, `venv/`, all
   `*.xlsx` (incl. `sample_data/LookupTable.xlsx` and the 2026-07-14 export)
   and `.graphify/`.
+- 16:05 WIB: with Allen's OK, now tracking `sample_data/LookupTable.xlsx`
+  (`.gitignore` exception). Checked first: it's dummy data (8 sheets,
+  hostnames like branch-rtr-01, no credentials). The real lookup table that
+  NGAGE uses at run time is copied into its temp dir and isn't in the repo.
 
 Next steps:
 1. Allen runs `python -m helper.grafana_fetch --only Branch.bw-in` on the DBS

@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+ext-rtr-01,GigabitEthernet0/0,150.00 Mb/s
+ext-rtr-02,GigabitEthernet0/0,410.00 Mb/s

@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+ent-sw-01,GigabitEthernet1/0/1,3500.00 Mb/s
+ent-sw-02,GigabitEthernet1/0/1,8200.00 Mb/s

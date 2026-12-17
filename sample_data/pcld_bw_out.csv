@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+pcld-sw-01,GigabitEthernet0/1,300.00 Mb/s
+pcld-sw-02,GigabitEthernet0/1,90.00 Mb/s

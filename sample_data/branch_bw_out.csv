@@ -1,0 +1,5 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+branch-rtr-01,GigabitEthernet0/1,410.00 Mb/s
+branch-rtr-02,GigabitEthernet0/1,300.00 Mb/s
+branch-rtr-03,GigabitEthernet0/1,12.50 Mb/s

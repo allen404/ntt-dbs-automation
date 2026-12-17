@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+f5-ltm-01,1.1,3.10 Gb/s
+f5-ltm-02,1.1,6.60 Gb/s

@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+idc-core-01,TenGigE1/1,6.50 Gb/s
+idc-core-02,TenGigE1/1,2.10 Gb/s

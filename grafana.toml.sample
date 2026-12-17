@@ -1,0 +1,35 @@
+# Grafana auto fetch config (proof of concept). Copy to grafana.toml.
+# No credentials here: you sign in to Grafana by hand in the browser window.
+
+[grafana]
+base_url = "https://reggraf.sgp.dbs.com:3000"
+org_id = 6
+timezone = "Asia/Jakarta"
+browser_channel = "msedge"          # or "chrome"
+download_button_label = "Download CSV"
+login_timeout_s = 300
+load_timeout_s = 180
+# output_dir = "fetched"            # used when .env.toml has no [sourceFiles] path
+# profile_dir = ""                  # default: NGAGE temp dir / browser-profile
+
+# --- 95 Percentile - Ops Metrics (uid VkozfnBnk) ---------------------------
+# Panel 82 = Bandwidth In, 84 = Bandwidth Out. One Tower per export.
+# hwtype has no "All" option and its values change, so the fetch reads the
+# live dropdown and selects every value. Device/Interface stay on All.
+
+[grafana.panels.Branch.bw-in]
+dashboard_uid = "VkozfnBnk"
+panel_id = 82
+vars = { Tower = "BRANCH", Device = "$__all", Interface = "$__all" }
+select_all_vars = ["hwtype"]
+expected_columns = ["Hostname", "Interface", "95 Percentile"]
+
+[grafana.panels.Branch.bw-out]
+dashboard_uid = "VkozfnBnk"
+panel_id = 84
+vars = { Tower = "BRANCH", Device = "$__all", Interface = "$__all" }
+select_all_vars = ["hwtype"]
+expected_columns = ["Hostname", "Interface", "95 Percentile"]
+
+# Next towers once Branch works: BUILDING, ENT (Enterprise), EXTRANET, IDC.
+# F5: 3GjetB87k panel 2 (pdc-cpu), panel 4 (sdc-cpu); TsNa5BUnz panel 2 (mem).

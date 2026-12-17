@@ -1,0 +1,4 @@
+Table,,,,,
+Hostname,Interface,95 Percentile
+bldg-rtr-01,GigabitEthernet0/1,555.00 Mb/s
+bldg-rtr-02,GigabitEthernet0/1,88.00 Mb/s
